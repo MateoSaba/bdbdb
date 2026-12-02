@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#1b2a4a"/>
+      <stop offset="100%" stop-color="#05070f"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" x2="1">
+      <stop offset="0%" stop-color="#9aa3ad"/>
+      <stop offset="50%" stop-color="#f2f4f7"/>
+      <stop offset="100%" stop-color="#8a939e"/>
+    </linearGradient>
+    <linearGradient id="dome" x1="0" x2="1">
+      <stop offset="0%" stop-color="#b8860b"/>
+      <stop offset="50%" stop-color="#ffd76a"/>
+      <stop offset="100%" stop-color="#a87400"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fond étoilé -->
+  <rect width="400" height="500" fill="url(#sky)"/>
+  <g fill="#fff">
+    <circle cx="30" cy="40" r="1.5"/><circle cx="90" cy="110" r="1"/>
+    <circle cx="350" cy="60" r="2"/><circle cx="300" cy="140" r="1"/>
+    <circle cx="60" cy="220" r="1.2"/><circle cx="370" cy="250" r="1.5"/>
+    <circle cx="180" cy="30" r="1"/><circle cx="250" cy="20" r="1.3"/>
+    <circle cx="20" cy="330" r="1"/><circle cx="385" cy="360" r="1"/>
+  </g>
+  <!-- Flocons -->
+  <g fill="#fff" opacity="0.8">
+    <circle cx="120" cy="60" r="3"/><circle cx="330" cy="190" r="3"/>
+    <circle cx="45" cy="160" r="2.5"/><circle cx="270" cy="90" r="2.5"/>
+    <circle cx="360" cy="420" r="3"/><circle cx="35" cy="400" r="2.5"/>
+  </g>
+
+  <!-- Sol enneigé -->
+  <ellipse cx="200" cy="470" rx="220" ry="45" fill="#e8f0ff"/>
+
+  <!-- Jambes / chenilles -->
+  <rect x="105" y="300" width="40" height="150" rx="10" fill="url(#metal)" stroke="#444" stroke-width="3"/>
+  <rect x="255" y="300" width="40" height="150" rx="10" fill="url(#metal)" stroke="#444" stroke-width="3"/>
+  <rect x="95" y="440" width="60" height="22" rx="6" fill="#5b6470" stroke="#333" stroke-width="3"/>
+  <rect x="245" y="440" width="60" height="22" rx="6" fill="#5b6470" stroke="#333" stroke-width="3"/>
+
+  <!-- Corps hexagonal -->
+  <path d="M140 230 L260 230 L275 260 L275 420 L125 420 L125 260 Z"
+        fill="url(#metal)" stroke="#444" stroke-width="3"/>
+  <!-- Panneaux verts -->
+  <rect x="150" y="275" width="40" height="55" rx="4" fill="#2e8b57" stroke="#1d5537" stroke-width="2"/>
+  <rect x="210" y="275" width="40" height="25" rx="4" fill="#c0392b" stroke="#7a2219" stroke-width="2"/>
+  <rect x="210" y="305" width="40" height="25" rx="4" fill="#2e8b57" stroke="#1d5537" stroke-width="2"/>
+  <rect x="150" y="345" width="100" height="14" rx="3" fill="#555"/>
+  <rect x="150" y="368" width="100" height="14" rx="3" fill="#555"/>
+  <rect x="150" y="391" width="100" height="14" rx="3" fill="#555"/>
+  <!-- Voyants -->
+  <circle cx="170" cy="290" r="5" fill="#7dff9a"/>
+  <circle cx="230" cy="288" r="4" fill="#ffe066"/>
+
+  <!-- Tête en dôme doré -->
+  <path d="M125 235 A75 75 0 0 1 275 235 Z" fill="url(#dome)" stroke="#6b4b00" stroke-width="3"/>
+  <rect x="122" y="228" width="156" height="12" rx="4" fill="#6b4b00"/>
+  <!-- Œil -->
+  <circle cx="200" cy="195" r="20" fill="#111" stroke="#333" stroke-width="3"/>
+  <circle cx="200" cy="195" r="10" fill="#3fa9ff"/>
+  <circle cx="195" cy="190" r="3.5" fill="#fff"/>
+  <!-- Petits capteurs -->
+  <circle cx="160" cy="205" r="6" fill="#ff5050" stroke="#333" stroke-width="2"/>
+  <rect x="228" y="200" width="22" height="10" rx="3" fill="#3fa9ff" stroke="#333" stroke-width="2"/>
+
+  <!-- Bonnet de Noël -->
+  <g transform="translate(0,-18)">
+  <path d="M135 175 Q200 70 300 95 Q265 120 262 172 Z" fill="#d62828" stroke="#8b0000" stroke-width="3"/>
+  <rect x="125" y="162" width="150" height="26" rx="13" fill="#fff" stroke="#ddd" stroke-width="2"/>
+  <circle cx="303" cy="98" r="16" fill="#fff" stroke="#ddd" stroke-width="2"/>
+  </g>
+
+  <!-- Texte -->
+  <text x="200" y="490" font-family="Verdana, sans-serif" font-size="22" text-anchor="middle"
+        fill="#c0392b" font-weight="bold">Joyeux Noël !</text>
+</svg>
